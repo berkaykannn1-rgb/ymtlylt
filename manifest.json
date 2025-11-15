@@ -1,0 +1,13 @@
+{
+    "name": "Minecraft Vitamin Hatırlatıcı",
+    "short_name": "Vitamin MC",
+    "start_url": ".",
+    "display": "standalone",
+    "background_color": "#373737",
+    "theme_color": "#8a593a",
+    "orientation": "portrait-primary",
+    "icons": [
+        { "src": "images/icon-192.png", "type": "image/png", "sizes": "192x192" },
+        { "src": "images/icon-512.png", "type": "image/png", "sizes": "512x512" }
+    ]
+}
